@@ -1,3 +1,3 @@
 # The GPS Has No Idea Where You Are
 
-Recalculating... and, just so we are clear, I never said this road existed.
+Recalculating — and for the record, I never actually said this road existed.
